@@ -1,0 +1,1 @@
+`docker run -d --name transcoder -p 34800:34800 --restart=unless-stopped -v /mnt/host/videos:/data/movies jeffwinn/plex-transcoder`
